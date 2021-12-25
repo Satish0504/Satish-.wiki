@@ -6,4 +6,4 @@
 |2|Satish|01fe21bbt027
 |3| Ramesh|01fe21bcv054
 |4|Akshata|01fe21bme054
-![](https://learnenglishteens.britishcouncil.org/sites/teens/files/styles/article/public/field/image/rs4492_177531624-hig.jpg?itok=twQuIEpP)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJpIRfoaDRgeoKk014fp38L2YwUlByjIm_gw&usqp=CAU)
