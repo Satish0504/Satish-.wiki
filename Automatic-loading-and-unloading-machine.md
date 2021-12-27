@@ -1,2 +1,4 @@
 |Slno|Project/idea|Functions|Components|Principle|Link|Team member,roll number and name|
 |----|------------|---------|----------|---------|-----|----------------------------------|
+|1   |Design of proposed system|it is carried out automatically|D.C.motor,wheel,pully,proximity sensor,Power supply unit,roller limit switch|Application of pressure|https://www.researchgate.net/publication/327781534_Design_and_development_of_automatic_loading_and_unloading_of_moulding_box_in_heat_moulding_machine|team no:3,roll no:353 Satish|
+|2|Loading and unloading stand|It gives support to the body|Cylinders|Hydraulic press|https://patents.google.com/patent/CN101648441A/en|team no:3,roll no:353 Satish|
