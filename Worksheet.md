@@ -7,8 +7,10 @@
 |4|What will be the maximum capacity of the load it can handle?|Around 2kg|Constraint|
 |5|It should be working on battery?|yes|Objective|
 |6|After completion of work it should give alert?|Yes|Function|
-|7|It should be portable?|Yes|Function|
+|7|It should be portable?|Yes|Objective|
 |8|It should be aesthetically pleasing?|Yes it will be|Objective|
 |9|How long it will take to load and unload?|Around 2 min|Constraint|
 |10|How do you wish the machine operate?|By single press of a button|Objective|
 |11|Which materials should be used?|Aluminium|Objective|
+
+## Problem definition: Design a automaic loading and unloading machine,able to do automatically loading and unloading the objects,machine should be easily portable and user friendly in nature.The machine must be less weighted around 2 to 3 kg and budget to build it should not cross 3000.
